@@ -1,0 +1,50 @@
+[
+    {
+        "id": "1",
+        "code": "root",
+        "name": "Root User",
+        "menu": [
+            "dashboard",
+            "menu",
+            "level",
+            "access-group",
+            "access-menu",
+            "announcement",
+            "master",
+            "faq",
+            "ticket",
+            "ticket-category",
+            "user",
+            "question",
+            "hidden-menu",
+            "notification"
+        ]
+    },
+    {
+        "id": "2",
+        "code": "admin",
+        "name": "Administrator",
+        "menu": [
+            "announcement",
+            "master",
+            "faq",
+            "ticket",
+            "ticket-category",
+            "user",
+            "question",
+            "hidden-menu",
+            "notification"
+        ]
+    },
+    {
+        "id": "3",
+        "code": "user",
+        "name": "User",
+        "menu": [
+            "ticket",
+            "user",
+            "hidden-menu",
+            "notification"
+        ]
+    }
+]
